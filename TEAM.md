@@ -11,6 +11,7 @@ Iedereen doet mee aan het projectplan en ontwerpt/schrijft code, ook testen we h
 * Thomas:  Het beginnen aan de achitectuur van het ontwerp
 * Chris: Een MoSCoW maken op basis van het project en later beginnen aan het reviewen
 * Lalo: -
+* Dilan: -
 
 ## 3. GitHub & Afspraken
 - Branching: Niemand commit zonder overleg.
