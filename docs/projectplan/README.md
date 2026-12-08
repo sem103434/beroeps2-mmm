@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Project | Music Magnet Magazine website en app (2024#009) |
+| Project | Music Magnet Magazine website en app |
 | Opdrachtgever | MMM |
-| Team | Groep 5 |
+| Team | Geen Stress |
 
 In dit plan geven we elk inzicht, elke eis en elke test een code (zoals **I1**, **E1**, **T1**). Zo kun je zien waar iets vandaan komt.
 
@@ -25,14 +25,14 @@ Ontwerp en maak een nieuwe website én een app voor smartphones voor MMM. Daarin
 
 ### Doelgroep
 
-- Jongeren van 14 tot 25 jaar.
+- Jongeren op het GLR.
 - Muziekliefhebbers.
 - Festivalgangers.
 - Iedereen die nieuwe muziek wil ontdekken.
 
 ### Doel
 
-Jongeren een nieuwe en complete muziekervaring geven met een moderne website en app.
+Jongeren inspiren om nieuwe muziek te leren kennen.
 
 ### Wat lever je op?
 
@@ -53,7 +53,7 @@ Jongeren een nieuwe en complete muziekervaring geven met een moderne website en 
 
 ### Wat hebben we onderzocht?
 
-De briefing noemt jongeren van 14 tot 25 jaar, muziekliefhebbers en festivalgangers. We wilden weten hoe zij nu nieuwe muziek vinden en wat ze daaraan irritant vinden.
+De briefing noemt jongeren van het GLR, muziekliefhebbers en festivalgangers. We wilden weten hoe zij nu nieuwe muziek vinden en wat ze daaraan irritant vinden.
 
 - **Interviews:** 6 jongeren tussen 15 en 23 jaar. Twee van hen gaan elke zomer naar festivals.
 - **Enquête:** 42 jongeren op school en in onze sportclubs.
