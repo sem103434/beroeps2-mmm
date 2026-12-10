@@ -4,7 +4,7 @@
 |---|---|
 | Project | Music Magnet Magazine website en app |
 | Opdrachtgever | MMM |
-| Team | Geen Stress |
+| Team | The Good Goys |
 
 In dit plan geven we elk inzicht, elke eis en elke test een code (zoals **I1**, **E1**, **T1**). Zo kun je zien waar iets vandaan komt.
 
